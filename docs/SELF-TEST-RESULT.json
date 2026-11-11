@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-11-11T07:33:49.138365+00:00",
+  "author": "Codex",
+  "classification": "Continuous-writer snapshot repair author self-tests; this revision awaits independent review",
+  "local_tests": 103,
+  "public_tests": 113,
+  "overlap": "Public and local suites overlap; do not sum as independent cases.",
+  "real_host_installation": "synthetic real-host startup and deny probes; Codex ordinary write blocked by nested sandbox; no normal persisted Codex trust acceptance",
+  "hosted_ci": "not run",
+  "network_or_model_calls_in_test_suites": 0,
+  "command": "python3 tests/run_checks.py",
+  "local_command": "python3 -B -m unittest test_guard test_memory_regressions; test_user_ledger test_memory_features; test_continuity test_items (respective directories)",
+  "python_execution": "This file records Python 3.12 author tests. The private release handoff separately records exact-ZIP Python 3.10/3.11 reruns.",
+  "recall_semantics": "As-of history snapshot; current constraints checked separately with at most three attempts; five-second lock-acquisition timeout."
+}

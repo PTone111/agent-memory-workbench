@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.runtime/
+*.zip
+.env
+memory/*.jsonl
+memory/*.json
+memory/*.lock
+memory/EFFECTIVE.md
+memory/daily-check/
+memory/exports/
+memory/ledger-archive/
+memory/*.sqlite3*
+tests/results-local/

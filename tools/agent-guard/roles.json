@@ -1,0 +1,17 @@
+{
+  "claude": {"duty": "Choose execution or review according to the current task; no permanent model restrictions."},
+  "codex": {"duty": "Choose execution or review according to the current task; no permanent model restrictions."},
+  "boundaries": [
+    "Funds, signatures, accounts and external publication stay within explicit user authorization.",
+    "A stopped task remains stopped until an explicit, source-linked release is recorded.",
+    "Record the current executor. Implementation self-tests do not replace independent acceptance.",
+    "Raw ledgers, source mappings and action events are program-written; corrections retain provenance."
+  ],
+  "protected_write": [
+    "memory/USER-LEDGER.jsonl", "memory/USER-LEDGER-CURSOR.json", "memory/USER-LEDGER-INDEX.jsonl",
+    "memory/AGENT-REPLIES.jsonl", "memory/AGENT-REPLIES-CURSOR.json", "memory/outward-log.jsonl", "memory/ACTION-STATE.jsonl",
+    "memory/ledger-archive/**", "memory/task-memory.sqlite3*"
+  ],
+  "paste_pattern": "post_tool\\.py\\b[^|;&]*\\bpaste-file\\s+(\"[^\"]+\"|'[^']+'|\\S+)",
+  "lint_projects": []
+}

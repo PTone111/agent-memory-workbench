@@ -1,0 +1,62 @@
+{
+  "format": "public-source-manifest-v1",
+  "shared_sources": {
+    "tools/agent-guard/guard.py": {
+      "sha256": "f1451343eef77130eedf749250cf0ef54778f1c09c0cce2b7a8ff79039df36a9",
+      "presentation_changes_only": true
+    },
+    "tools/agent-guard/daily_check.py": {
+      "sha256": "1c2419b254e4df76711484d8da0377c0fd7e6a4aab9dba15910b19a4190c53ee",
+      "presentation_changes_only": true
+    },
+    "tools/agent-guard/test_guard.py": {
+      "sha256": "1adf17ec2ea7b89443d391daa39453b58c0b06e90af932fcd49076c9fcfc78f8",
+      "presentation_changes_only": true
+    },
+    "tools/agent-guard/test_memory_regressions.py": {
+      "sha256": "21f8671ac55fd3b7d0f4a13769a23fb78dd94f6be70b566fd255361ccd8c6648",
+      "presentation_changes_only": true
+    },
+    "tools/agent-sync/user_ledger.py": {
+      "sha256": "745d2045eb4b265c5c0a776dac244007b86091ee204c47432a0a050ad3d3db1c",
+      "presentation_changes_only": true
+    },
+    "tools/agent-sync/reply_ledger.py": {
+      "sha256": "f8d003c9c53672ab17de5f5f4822375403fb43289196376ab31d3daa085ff559",
+      "presentation_changes_only": true
+    },
+    "tools/agent-sync/test_user_ledger.py": {
+      "sha256": "635d2aba702989dc9db14166554a2349962aaa90768bbf926d0a8b209c52aa07",
+      "presentation_changes_only": true
+    },
+    "tools/agent-sync/memory_store.py": {
+      "sha256": "56b2a47db38df477a1912601ac62991a8f8fb25d169871220fcb7ffddc745952",
+      "presentation_changes_only": true
+    },
+    "tools/agent-sync/task_memory.py": {
+      "sha256": "ea0e4f0bde40602855208421f4e88d8604a4018005e6ddb970b603743f2e9113",
+      "presentation_changes_only": true
+    },
+    "tools/agent-sync/test_memory_features.py": {
+      "sha256": "40c543a9263c29f4a58e673fd8dd9f7bd02b63b54fc25b8be25f0ae362694f96",
+      "presentation_changes_only": true
+    },
+    "memory/continuity.py": {
+      "sha256": "546a508605a3155a146dbbaef11c600667998d1c06675b9382f7423c1d90d3a5",
+      "presentation_changes_only": true
+    },
+    "memory/items.py": {
+      "sha256": "75e4c157561fc4d634111f600ad285646ce85e995baf734f25d216e8eefc150a",
+      "presentation_changes_only": true
+    },
+    "memory/test_continuity.py": {
+      "sha256": "f6ad0bedc2bc684d82f18b4fb789c4dd13af0a1db4a6a75c50f22fa7af15406f",
+      "presentation_changes_only": true
+    },
+    "memory/test_items.py": {
+      "sha256": "bbeef994c19f841ff3bf1d5e3b9d1d4ef77f5e3b75b4d3496a7e95f6ff38f1ba",
+      "presentation_changes_only": true
+    }
+  },
+  "excluded": "All runtime memory, raw conversations, private failure corpus and model outputs."
+}
