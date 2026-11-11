@@ -2,7 +2,7 @@
 
 A local, inspectable memory and handoff workbench for a person working with Claude Code and Codex. It keeps user messages linked to their original transcripts, records task-scoped holds, and regenerates a shared view of decisions and project state.
 
-**Status: reviewed engineering candidate, prepared for first public release.** The validation5 core received independent review within the John–Claude–Codex team, with 113 checks passing on each of Python 3.10, 3.11 and 3.12. This upload changes documentation only; the reviewed executable and test files are unchanged. No API key, vector database or model call is needed for the demo and mechanical tests. Hosted GitHub Actions and complete real-host hook validation remain pending.
+**Status: reviewed engineering candidate, first public release on 2026-11-11.** The validation5 core received independent review within the John–Claude–Codex team, with 113 checks passing on each of Python 3.10, 3.11 and 3.12. This upload changes documentation only; the reviewed executable and test files are unchanged. No API key, vector database or model call is needed for the demo and mechanical tests. A hosted GitHub Actions run on the first public commit (`06acdaf`) passed on Python 3.10 and 3.12; Python 3.11 is not in the CI matrix and rests on the earlier isolated local run. Complete real-host hook validation remains pending.
 
 A small synthetic two-model evaluation found **no consistent performance gain** from supplying workbench context. Both models preserved recorded stops in the tested cases. See [evaluation and limitations](docs/EVALUATION.md) for denominators, incomplete jobs and interpretation limits.
 
