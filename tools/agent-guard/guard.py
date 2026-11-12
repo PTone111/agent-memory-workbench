@@ -124,7 +124,7 @@ def update_ledger():
         return
     for script in ("user_ledger.py", "reply_ledger.py"):
         try:
-            subprocess.run([sys.executable, str(ROOT / "tools/agent-sync" / script), "update"],
+            subprocess.run([sys.executable, str(HERE.parent / "agent-sync" / script), "update"],
                            cwd=str(ROOT), capture_output=True, timeout=20)
         except (OSError, subprocess.SubprocessError):
             pass

@@ -4,8 +4,8 @@
     ".gitignore": "f08c3067dc18e06dd474fa4bdfe9936b64fa10f2765e09c1ab855861c11365c3",
     ".github/workflows/tests.yml": "32e83ff81cf7d4ece1ddf011e658f05d3d0279f56817e1bf67b844901ea5d192",
     "LICENSE": "3b08fceb43549b2d643b524252dcdcce58dd6a0dfbd77e18d06580f0f3471298",
-    "README.md": "315f0f3e173a23d061a3199b63707b612b059905ff1ba4104e0295ae2d74b006",
-    "SOURCE-MANIFEST.json": "d8462700e87e4f0067dd23030731274acc446e216f24a26511b7e0c2af99b1b7",
+    "README.md": "2ce190171f002abb837375a0ca956899e22f658ffcdfeef2a61ab07525787588",
+    "SOURCE-MANIFEST.json": "a55d67642abc0541554dd55bf240af2a24b143c3abc6a1e58e75309055e125c4",
     "workbench.py": "94ef6e60b7aadf56d64fe4ce87a61a72f714ad1c6c29dd55f872f4cef61b22cb",
     "config/roles.example.json": "dda40214f3395b02e8a0838a605ebe77fe5f1272ad2841a5ca48a8495d2a4c98",
     "docs/AGENTS.example.md": "8ab927cf758dbb84f8f80d54187115c906a00a3689e2e44b2fa05cdd4d8d61a0",
@@ -15,7 +15,7 @@
     "docs/PORTFOLIO.md": "a9e5261869dd7e4774b45e6c3971f8aa56d8ebaf25082a5a852030851a58e297",
     "docs/REVIEW.md": "896d5981a75f0e300b1f9cb8a63338e0d8c8623789e0e049112a25b93e4e1667",
     "docs/SELF-TEST-RESULT.json": "895cd452afd70081fd6f8f7c6f7658f61b6e402c4c577cccfbf81feb0b31a50b",
-    "tools/agent-guard/guard.py": "f1451343eef77130eedf749250cf0ef54778f1c09c0cce2b7a8ff79039df36a9",
+    "tools/agent-guard/guard.py": "e0d1f5f595333980be86bb59dbf7f8e939af62a2039538a97d959245ae9c607d",
     "tools/agent-guard/roles.json": "dda40214f3395b02e8a0838a605ebe77fe5f1272ad2841a5ca48a8495d2a4c98",
     "tools/agent-guard/daily_check.py": "1c2419b254e4df76711484d8da0377c0fd7e6a4aab9dba15910b19a4190c53ee",
     "tools/agent-guard/test_guard.py": "1adf17ec2ea7b89443d391daa39453b58c0b06e90af932fcd49076c9fcfc78f8",
@@ -30,9 +30,10 @@
     "memory/items.py": "75e4c157561fc4d634111f600ad285646ce85e995baf734f25d216e8eefc150a",
     "memory/test_continuity.py": "f6ad0bedc2bc684d82f18b4fb789c4dd13af0a1db4a6a75c50f22fa7af15406f",
     "memory/test_items.py": "bbeef994c19f841ff3bf1d5e3b9d1d4ef77f5e3b75b4d3496a7e95f6ff38f1ba",
-    "tests/run_checks.py": "faa5d599398109f6f686adce35a0df03bbb49b5bb685b921e818a15c6cd0719a",
+    "tests/run_checks.py": "09634543a0cfab31c8bcf8e96bc5f7941e2fc0a8b6849f6727e6ca8b49b461b6",
     "tests/test_portable.py": "5440cd869945303bd1e8a87f7dbc590dfb7a8e818931314d15d9c71dc80dc88b",
+    "tests/test_startup_capture.py": "b31906372d2bdc7b11cee98f3db1989c8e4cfa51403fea5425aaf4b0521f6d9e",
     "tests/release_check.py": "88521420e2a8a33456f60b7bda91001a18538932b9137d04ddd1d97240a41603",
-    "tests/freeze_release.py": "cadb103f1b74bac418f34b51917d592bf239d8d48b0f436125b1c062ac54d1c3"
+    "tests/freeze_release.py": "16827513216c7e4ef3055a5480c20c121dedc4e627f4c21994a95f1a5aa109f1"
   }
 }

@@ -11,7 +11,7 @@ def main():
     results=[]
     for folder, tests in [('tools/agent-guard',['test_guard','test_memory_regressions']),
                           ('tools/agent-sync',['test_user_ledger','test_memory_features']),
-                          ('memory',['test_continuity','test_items']),('tests',['test_portable'])]:
+                          ('memory',['test_continuity','test_items']),('tests',['test_portable','test_startup_capture'])]:
         p=subprocess.run([sys.executable,'-B','-m','unittest','-v',*tests],cwd=ROOT/folder,text=True,capture_output=True)
         results.append({'suite':folder,'exit_code':p.returncode})
         print(p.stdout,end='');print(p.stderr,end='')

@@ -1,3 +1,5 @@
+> **v0.1.1.** Fixes automatic user-message/reply capture by the installed guard start hook when the runtime workspace is separate from the installed package: the hook now locates the adjacent `agent-sync` scripts from the guard's own install directory instead of `runtime/tools`. Capture remains opt-in. Changed code: `tools/agent-guard/guard.py`; new regression tests: `tests/test_startup_capture.py`. v0.1.0 (commit `89d9fba`) is the earlier release and lacks this fix.
+
 # Agent Memory Workbench
 
 A local, inspectable memory and handoff workbench for a person working with Claude Code and Codex. It keeps user messages linked to their original transcripts, records task-scoped holds, and regenerates a shared view of decisions and project state.

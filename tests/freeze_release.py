@@ -36,6 +36,7 @@ memory/test_continuity.py
 memory/test_items.py
 tests/run_checks.py
 tests/test_portable.py
+tests/test_startup_capture.py
 tests/release_check.py
 tests/freeze_release.py
 '''.split()

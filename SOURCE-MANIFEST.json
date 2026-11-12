@@ -2,8 +2,9 @@
   "format": "public-source-manifest-v1",
   "shared_sources": {
     "tools/agent-guard/guard.py": {
-      "sha256": "f1451343eef77130eedf749250cf0ef54778f1c09c0cce2b7a8ff79039df36a9",
-      "presentation_changes_only": true
+      "sha256": "e0d1f5f595333980be86bb59dbf7f8e939af62a2039538a97d959245ae9c607d",
+      "presentation_changes_only": false,
+      "v0_1_1_change": "v0.1.1: resolve hook collectors from the installed package directory, not the runtime workspace."
     },
     "tools/agent-guard/daily_check.py": {
       "sha256": "1c2419b254e4df76711484d8da0377c0fd7e6a4aab9dba15910b19a4190c53ee",
@@ -58,5 +59,11 @@
       "presentation_changes_only": true
     }
   },
-  "excluded": "All runtime memory, raw conversations, private failure corpus and model outputs."
+  "excluded": "All runtime memory, raw conversations, private failure corpus and model outputs.",
+  "release": {
+    "version": "0.1.1",
+    "base_release": "v0.1.0",
+    "base_commit": "89d9fba409ff5f34e462d47eb0cbf7a04e98919a",
+    "status": "released as v0.1.1"
+  }
 }
