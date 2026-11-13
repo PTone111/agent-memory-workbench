@@ -1,0 +1,26 @@
+{
+  "name": "agent-memory-workbench",
+  "owner": {
+    "name": "A-Tao990"
+  },
+  "plugins": [
+    {
+      "name": "agent-memory-workbench",
+      "source": "./",
+      "description": "Inspectable local memory and handoff tools for Claude Code and Codex: source-linked retrieval, task-scoped holds, current-state recovery.",
+      "version": "0.1.1",
+      "category": "productivity",
+      "tags": [
+        "memory",
+        "handoff",
+        "claude-code",
+        "codex",
+        "agent-memory"
+      ],
+      "author": {
+        "name": "A-Tao990"
+      }
+    }
+  ],
+  "description": "Agent Memory Workbench: local, source-linked memory and handoff tooling for Claude Code and Codex."
+}

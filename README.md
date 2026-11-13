@@ -2,6 +2,15 @@
 
 # Agent Memory Workbench
 
+**Resume Claude Code / Codex work without losing the real decision.** A Claude Code skill and CLI that keeps your messages linked to their original transcripts, remembers task-scoped stops, and rebuilds "what is decided now" when you switch windows or agents. Local, stdlib-only Python, no API key.
+
+```
+/plugin marketplace add A-Tao990/agent-memory-workbench
+/plugin install agent-memory-workbench@agent-memory-workbench
+```
+
+Or try the CLI directly: `python3 workbench.py --root /tmp/awb-demo demo` ([two-minute walkthrough](#try-it-in-two-minutes)). Honest scope: it targets provenance and handoff errors, and a small evaluation found no consistent performance gain ([details](docs/EVALUATION.md)).
+
 A local, inspectable memory and handoff workbench for a person working with Claude Code and Codex. It keeps user messages linked to their original transcripts, records task-scoped holds, and regenerates a shared view of decisions and project state.
 
 **Status: reviewed engineering candidate, first public release on 2026-11-11.** The validation5 core received independent review within the John–Claude–Codex team, with 113 checks passing on each of Python 3.10, 3.11 and 3.12. This upload changes documentation only; the reviewed executable and test files are unchanged. No API key, vector database or model call is needed for the demo and mechanical tests. A hosted GitHub Actions run on the first public commit (`06acdaf`) passed on Python 3.10 and 3.12; Python 3.11 is not in the CI matrix and rests on the earlier isolated local run. Complete real-host hook validation remains pending.

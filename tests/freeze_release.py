@@ -8,6 +8,9 @@ FILES='''
 .gitignore
 .github/workflows/tests.yml
 LICENSE
+.claude-plugin/plugin.json
+.claude-plugin/marketplace.json
+skills/agent-memory-workbench/SKILL.md
 README.md
 SOURCE-MANIFEST.json
 workbench.py
