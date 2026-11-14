@@ -12,6 +12,7 @@ LICENSE
 .claude-plugin/marketplace.json
 skills/agent-memory-workbench/SKILL.md
 README.md
+CHANGELOG.md
 SOURCE-MANIFEST.json
 workbench.py
 config/roles.example.json

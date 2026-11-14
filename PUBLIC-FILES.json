@@ -2,12 +2,13 @@
   "format": "public-files-v1",
   "files": {
     ".gitignore": "f08c3067dc18e06dd474fa4bdfe9936b64fa10f2765e09c1ab855861c11365c3",
-    ".github/workflows/tests.yml": "32e83ff81cf7d4ece1ddf011e658f05d3d0279f56817e1bf67b844901ea5d192",
+    ".github/workflows/tests.yml": "b6b99211c8f35b746b1f789f0b23399ec53628e10cd78d47e9299e9d8b269f91",
     "LICENSE": "3b08fceb43549b2d643b524252dcdcce58dd6a0dfbd77e18d06580f0f3471298",
     ".claude-plugin/plugin.json": "e69ee377f8bf6a21971086b9dd6c3f1f6f13e59903bc266b556db15ad1e900f6",
     ".claude-plugin/marketplace.json": "cd66d1db95b338e4e327979e75e4a5ecb8ff04c0bb0ecfe65217510fc694582a",
     "skills/agent-memory-workbench/SKILL.md": "5da575d261efa3b7382954bb7a831717db69dd087e0d7fde2f4e5902ead005d6",
-    "README.md": "fcc27ab8505bf317924a5c0ba0b1aecbd1ba6bcba7219fcadcfe8b794e70e132",
+    "README.md": "8100a6dd255b235236825fddbfbc480810cf7e279e43797b6ad74eba69c71e0c",
+    "CHANGELOG.md": "2088b7ebeec0a1c18f56a39693156f7a3bb14eedfd2e30c932dd4c93cf06b818",
     "SOURCE-MANIFEST.json": "a55d67642abc0541554dd55bf240af2a24b143c3abc6a1e58e75309055e125c4",
     "workbench.py": "94ef6e60b7aadf56d64fe4ce87a61a72f714ad1c6c29dd55f872f4cef61b22cb",
     "config/roles.example.json": "dda40214f3395b02e8a0838a605ebe77fe5f1272ad2841a5ca48a8495d2a4c98",
@@ -37,6 +38,6 @@
     "tests/test_portable.py": "5440cd869945303bd1e8a87f7dbc590dfb7a8e818931314d15d9c71dc80dc88b",
     "tests/test_startup_capture.py": "b31906372d2bdc7b11cee98f3db1989c8e4cfa51403fea5425aaf4b0521f6d9e",
     "tests/release_check.py": "88521420e2a8a33456f60b7bda91001a18538932b9137d04ddd1d97240a41603",
-    "tests/freeze_release.py": "a63db3fd93bad51198b1c2fdd222092da4ee819270f2efd2b6d3196c5eb78bea"
+    "tests/freeze_release.py": "2bae0bf695a57951b44cb977ba31d143cbf8100aa17d31238f3608520ca23cbb"
   }
 }

@@ -1,21 +1,39 @@
-> **v0.1.1.** Fixes automatic user-message/reply capture by the installed guard start hook when the runtime workspace is separate from the installed package: the hook now locates the adjacent `agent-sync` scripts from the guard's own install directory instead of `runtime/tools`. Capture remains opt-in. Changed code: `tools/agent-guard/guard.py`; new regression tests: `tests/test_startup_capture.py`. v0.1.0 (commit `89d9fba`) is the earlier release and lacks this fix.
-
 # Agent Memory Workbench
 
-**Resume Claude Code / Codex work without losing the real decision.** A Claude Code skill and CLI that keeps your messages linked to their original transcripts, remembers task-scoped stops, and rebuilds "what is decided now" when you switch windows or agents. Local, stdlib-only Python, no API key.
+**Stops AI coding agents from losing or misreading what you decided.**
+A small local tool for Claude Code and Codex: every message stays linked to its original transcript, "pause this task" is recorded by a program (not by the agent's memory), and the current state of each project is rebuilt from verified sources when you switch windows or agents.
+
+Pure Python standard library · no API key · no model calls · no network · Python 3.10+
+
+## Try it in two minutes
+
+```sh
+git clone https://github.com/A-Tao990/agent-memory-workbench
+cd agent-memory-workbench
+python3 workbench.py --root /tmp/awb-demo demo
+python3 tests/run_checks.py
+```
+
+Real output from the synthetic demo (abridged):
+
+```json
+"held_after_unrelated_message": true,   // a stop is NOT cleared by an unrelated chat message
+"other_task_not_held": true,            // stopping one task does not freeze the others
+"blocked_projects": ["export"],         // "waiting on input" ...
+"user_paused_projects": [],             // ... is not "the user paused it"
+"verified_original": "Pause the announcement post. Continue the export task."
+```
+
+Install as a Claude Code plugin:
 
 ```
 /plugin marketplace add A-Tao990/agent-memory-workbench
 /plugin install agent-memory-workbench@agent-memory-workbench
 ```
 
-Or try the CLI directly: `python3 workbench.py --root /tmp/awb-demo demo` ([two-minute walkthrough](#try-it-in-two-minutes)). Honest scope: it targets provenance and handoff errors, and a small evaluation found no consistent performance gain ([details](docs/EVALUATION.md)).
+**Scope, honestly:** it fixes *provenance and hand-off* errors (who said what, which task is paused). It does not make a model smarter: a small synthetic evaluation found no consistent accuracy gain ([details](docs/EVALUATION.md)). Hooks are cooperative, not a sandbox. Tested on Linux in CI on Python 3.10, 3.11 and 3.12; real-host hook validation is still pending. About 3,700 lines of Python; the tests make 0 model calls and 0 network calls.
 
-A local, inspectable memory and handoff workbench for a person working with Claude Code and Codex. It keeps user messages linked to their original transcripts, records task-scoped holds, and regenerates a shared view of decisions and project state.
-
-**Status: reviewed engineering candidate, first public release on 2026-11-11.** The validation5 core received independent review within the John–Claude–Codex team, with 113 checks passing on each of Python 3.10, 3.11 and 3.12. This upload changes documentation only; the reviewed executable and test files are unchanged. No API key, vector database or model call is needed for the demo and mechanical tests. A hosted GitHub Actions run on the first public commit (`06acdaf`) passed on Python 3.10 and 3.12; Python 3.11 is not in the CI matrix and rests on the earlier isolated local run. Complete real-host hook validation remains pending.
-
-A small synthetic two-model evaluation found **no consistent performance gain** from supplying workbench context. Both models preserved recorded stops in the tested cases. See [evaluation and limitations](docs/EVALUATION.md) for denominators, incomplete jobs and interpretation limits.
+Built by the repository owner with Claude and Codex in alternating roles; not affiliated with OpenAI or Anthropic. Release notes: [CHANGELOG.md](CHANGELOG.md).
 
 ## Why this exists
 
