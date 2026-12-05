@@ -8,7 +8,7 @@ Pure Python standard library · no API key · no model calls · no network · Py
 ## Try it in two minutes
 
 ```sh
-git clone https://github.com/A-Tao990/agent-memory-workbench
+git clone https://github.com/PTone111/agent-memory-workbench
 cd agent-memory-workbench
 python3 workbench.py --root /tmp/awb-demo demo
 python3 tests/run_checks.py
@@ -27,7 +27,7 @@ Real output from the synthetic demo (abridged):
 Install as a Claude Code plugin:
 
 ```
-/plugin marketplace add A-Tao990/agent-memory-workbench
+/plugin marketplace add PTone111/agent-memory-workbench
 /plugin install agent-memory-workbench@agent-memory-workbench
 ```
 
