@@ -1,7 +1,7 @@
 {
   "name": "agent-memory-workbench",
   "owner": {
-    "name": "A-Tao990"
+    "name": "PTone111"
   },
   "plugins": [
     {
@@ -18,7 +18,7 @@
         "agent-memory"
       ],
       "author": {
-        "name": "A-Tao990"
+        "name": "PTone111"
       }
     }
   ],
